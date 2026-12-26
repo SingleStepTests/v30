@@ -1,0 +1,175 @@
+{
+  "cpu": "V30",
+  "suite": "1.0",
+  "format": "MOO 1.2",
+  "files": [
+    {
+      "file": "0F10.MOO.gz",
+      "tests": 3,
+      "cycles": 46,
+      "sha256": "ed03b01897923ddecc693d65f802265c574b2ac0e524a0c80e4cdd7858640f05",
+      "description": "Testing byte TEST1 (CL index) followed by CWD for K-source selection and wrapping bit indices."
+    },
+    {
+      "file": "0F11.MOO.gz",
+      "tests": 3,
+      "cycles": 39,
+      "sha256": "9311aff3d6993dc76b2bfb44862cf0ebe938c45eb21a491ef13e133cc32fda88",
+      "description": "Testing word TEST1 (CL index) followed by CWD for K-source selection and wrapping bit indices."
+    },
+    {
+      "file": "0F12.MOO.gz",
+      "tests": 3,
+      "cycles": 49,
+      "sha256": "082afad0afddf3672d1d181640b1d07084d09d53be5008a8eb3cd4e892c52628",
+      "description": "Testing byte CLR1 (CL index) followed by CWD for K-source selection and wrapping bit indices."
+    },
+    {
+      "file": "0F13.MOO.gz",
+      "tests": 3,
+      "cycles": 42,
+      "sha256": "a617edf9fc693442cde281fb65fe7c9b7eb57fd5d0d8bcc10291736509b85c68",
+      "description": "Testing word CLR1 (CL index) followed by CWD for K-source selection and wrapping bit indices."
+    },
+    {
+      "file": "0F14.MOO.gz",
+      "tests": 3,
+      "cycles": 46,
+      "sha256": "b131358632ebf77547ec843155a2c7c1a8cfe7101fd897c1fc441d2276c505bd",
+      "description": "Testing byte SET1 (CL index) followed by CWD for K-source selection and wrapping bit indices."
+    },
+    {
+      "file": "0F15.MOO.gz",
+      "tests": 3,
+      "cycles": 39,
+      "sha256": "38ed1d0a467378e29df5a4539114ba10fca5c2aae8860d05e3b7bcdef80efc7e",
+      "description": "Testing word SET1 (CL index) followed by CWD for K-source selection and wrapping bit indices."
+    },
+    {
+      "file": "0F16.MOO.gz",
+      "tests": 3,
+      "cycles": 46,
+      "sha256": "b4fb0c4bee5798b63bafaf8b649dacf2479391a0180ebbbf0b553756c20dbc88",
+      "description": "Testing byte NOT1 (CL index) followed by CWD for K-source selection and wrapping bit indices."
+    },
+    {
+      "file": "0F17.MOO.gz",
+      "tests": 3,
+      "cycles": 39,
+      "sha256": "addfea518682773722952a5c899b7afdd7797611546195ac30d6c6b97e54a16b",
+      "description": "Testing word NOT1 (CL index) followed by CWD for K-source selection and wrapping bit indices."
+    },
+    {
+      "file": "0F18.MOO.gz",
+      "tests": 9,
+      "cycles": 138,
+      "sha256": "1769f7b5b52a796fd54b47e88e6d241c5ca3d367986f1237c27edba160fdd523",
+      "description": "Testing byte TEST1 (immediate index) followed by CWD for K-source selection and bit-mask positions."
+    },
+    {
+      "file": "0F19.MOO.gz",
+      "tests": 18,
+      "cycles": 276,
+      "sha256": "e717089302459fc3f5ccb561d8df486909a18fd790b66050832dbe75580049b5",
+      "description": "Testing word TEST1 (immediate index) followed by CWD for K-source selection and bit-mask positions."
+    },
+    {
+      "file": "0F1A.MOO.gz",
+      "tests": 3,
+      "cycles": 51,
+      "sha256": "f4d3667044df34785b61c4bfce7d6538ca41323bc138bcca6530820a3e31f348",
+      "description": "Testing byte CLR1 (immediate index) followed by CWD for K-source selection and bit-mask positions."
+    },
+    {
+      "file": "0F1B.MOO.gz",
+      "tests": 3,
+      "cycles": 45,
+      "sha256": "3bc4ce1e9f26a30a124e866b4dc7b129dab507c94e7caaf519836ecb9ffbf840",
+      "description": "Testing word CLR1 (immediate index) followed by CWD for K-source selection and bit-mask positions."
+    },
+    {
+      "file": "0F1C.MOO.gz",
+      "tests": 3,
+      "cycles": 49,
+      "sha256": "c75808c4aeaefbb6a027aa44c66ebd74926927c5276a850af8bbc57cb29d324b",
+      "description": "Testing byte SET1 (immediate index) followed by CWD for K-source selection and bit-mask positions."
+    },
+    {
+      "file": "0F1D.MOO.gz",
+      "tests": 3,
+      "cycles": 42,
+      "sha256": "0f050c7d687d222ead05b5952b73c8f79f1e8d48e4bf92ad3deffad4852528b0",
+      "description": "Testing word SET1 (immediate index) followed by CWD for K-source selection and bit-mask positions."
+    },
+    {
+      "file": "0F1E.MOO.gz",
+      "tests": 3,
+      "cycles": 49,
+      "sha256": "26b68901fc298d2dfdd8b6387fbedede90c66894a13aef45ebf3caa523ebeea6",
+      "description": "Testing byte NOT1 (immediate index) followed by CWD for K-source selection and bit-mask positions."
+    },
+    {
+      "file": "0F1F.MOO.gz",
+      "tests": 3,
+      "cycles": 42,
+      "sha256": "a28d5d98b8ab438d8da5961c9df33d1ad1415ef0a518c29826bfc301a417a7c4",
+      "description": "Testing word NOT1 (immediate index) followed by CWD for K-source selection and bit-mask positions."
+    },
+    {
+      "file": "0F20.MOO.gz",
+      "tests": 12,
+      "cycles": 551,
+      "sha256": "3f09bf2225466b03aaa4810b840ecb15f50d1deef5f392b8d81e430e84f9c3c4",
+      "description": "Testing ADD4S followed by CWD across zero, unadjusted, decimal-correction and multi-byte carry cases."
+    },
+    {
+      "file": "0F22.MOO.gz",
+      "tests": 12,
+      "cycles": 551,
+      "sha256": "20c83b48235ff2b35a39ad373ae9ced9b0dff34df340e8a03da0f62991cb056f",
+      "description": "Testing SUB4S followed by CWD across zero, unadjusted, decimal-correction and multi-byte borrow cases."
+    },
+    {
+      "file": "0F26.MOO.gz",
+      "tests": 12,
+      "cycles": 549,
+      "sha256": "f9907b5389da8657c151943c6c84eaef8bdddbac72b07aec4670fa10d19c6b1d",
+      "description": "Testing CMP4S followed by CWD across zero, unadjusted, decimal-correction and multi-byte borrow cases."
+    },
+    {
+      "file": "27.MOO.gz",
+      "tests": 28,
+      "cycles": 319,
+      "sha256": "31c1b6e80d967c2a00a752dff9d100514b584a2c9dc63a3a63ed00f75978b56c",
+      "description": "Testing DAA followed by CWD across adjustment thresholds, AF/CF combinations and decimal/bit-mask transitions."
+    },
+    {
+      "file": "2F.MOO.gz",
+      "tests": 25,
+      "cycles": 269,
+      "sha256": "006055841d902252003d7d856affecf02102c20deb188e8b23968f6cef137795",
+      "description": "Testing DAS followed by CWD across adjustment thresholds, AF/CF combinations and DAS-to-DAA transitions."
+    },
+    {
+      "file": "37.MOO.gz",
+      "tests": 13,
+      "cycles": 198,
+      "sha256": "7b473c096b08af3ede21ceb625a305b0da9b01841ef3525c6b18b26d37b371f6",
+      "description": "Testing AAA followed by CWD across adjustment states, AH sign-boundary crossings and AAA-to-AAS transitions."
+    },
+    {
+      "file": "3F.MOO.gz",
+      "tests": 13,
+      "cycles": 193,
+      "sha256": "884a9abec0691ce3cfb9c003be8250d12b07473881ce5d20558ec406fceae2d0",
+      "description": "Testing AAS followed by CWD across adjustment states, AH sign-boundary crossings and AAS-to-AAA transitions."
+    },
+    {
+      "file": "99.MOO.gz",
+      "tests": 4,
+      "cycles": 43,
+      "sha256": "f1f2a5f8c0140787a0173444e83f4d62a190fade1c58494200596a2239748e89",
+      "description": "Testing NOP followed by CWD as baseline sign-extension controls (AX=0000h, 7FFFh, 8000h and FFFFh)."
+    }
+  ]
+}

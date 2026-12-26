@@ -1,0 +1,158 @@
+{
+  "database": "data/index.json",
+  "title": "NEC V30 V1 test suites",
+  "cpu": "v30",
+  "base_url": "https://raw.githubusercontent.com/SingleStepTests/v30/main/",
+  "isa_csv": "data/v30.csv",
+  "fpu_csv": "data/x87.csv",
+  "repository": "https://github.com/SingleStepTests/v30",
+  "documents": [
+    {
+      "slug": "readme",
+      "title": "NEC V30 Test Suite Overview",
+      "description": "Hardware-derived emulator tests for the NEC V30, produced by Daniel Balsom using the ArduinoX86 interface and test generator.",
+      "file": "data/docs/README.md",
+      "source": "README.md"
+    },
+    {
+      "slug": "v1-readme",
+      "title": "NEC V30 V1 Overview",
+      "description": "Choose full for the complete collection or minimal for a shorter regression run. Search the chosen directory recursively for *.MOO.gz. The minimal\u2026",
+      "file": "data/docs/v1/README.md",
+      "source": "v1/README.md"
+    },
+    {
+      "slug": "v1-full-readme",
+      "title": "V1 Full Suite",
+      "description": "Complete NEC V30 V1 hardware captures across core, TIN, WAIT, supplemental, and undefined suites.",
+      "file": "data/docs/v1/full/README.md",
+      "source": "v1/full/README.md"
+    },
+    {
+      "slug": "docs-8080-emulation",
+      "title": "8080 Emulation on the NEC V30",
+      "description": "The V30 starts in native x86 mode. BRKEM switches it to 8080 mode and starts executing Intel 8080 code at an address from the interrupt vector table.\u2026",
+      "file": "data/docs/docs/8080_emulation.md",
+      "source": "docs/8080_emulation.md"
+    },
+    {
+      "slug": "docs-bext",
+      "title": "Handling V30 BEXT Operand Overlap",
+      "description": "BEXT (NEC's EXT, opcodes 0F33 and 0F3B) uses AX as temporary storage. Updating the first operand can overwrite that temporary when the operand is AL\u2026",
+      "file": "data/docs/docs/bext.md",
+      "source": "docs/bext.md"
+    },
+    {
+      "slug": "docs-interrupts",
+      "title": "Testing V30 Interrupts, NMI and the Trap Flag",
+      "description": "The V30 has two external hardware pins that can cause normal instruction flow to be interrupted.",
+      "file": "data/docs/docs/interrupts.md",
+      "source": "docs/interrupts.md"
+    },
+    {
+      "slug": "docs-undefined-flags",
+      "title": "Undefined Flags on the V30",
+      "description": "As a quick reference, here is the layout of the V30's FLAGS register in native mode.",
+      "file": "data/docs/docs/undefined_flags.md",
+      "source": "docs/undefined_flags.md"
+    },
+    {
+      "slug": "v1-full-supplemental-readme",
+      "title": "V30 supplemental regressions",
+      "description": "5,452 tests in 116 files, MOO 1.2 / collection 1.0. These tests cover multi-instruction interactions and large-count edge cases that don't fit in the\u2026",
+      "file": "data/docs/v1/full/supplemental/README.md",
+      "source": "v1/full/supplemental/README.md"
+    },
+    {
+      "slug": "v1-full-supplemental-index",
+      "title": "Supplemental test index (full)",
+      "description": "Per-file descriptions across all seven supplemental directories. See index.csv for individual test cases and index.json for file hashes.",
+      "file": "data/docs/v1/full/supplemental/INDEX.md",
+      "source": "v1/full/supplemental/INDEX.md"
+    },
+    {
+      "slug": "v1-full-supplemental-ea-readme",
+      "title": "NEC V30 effective address timing",
+      "description": "These 96 hardware captures test when the V30 starts a memory transfer as the instruction queue refills. Each sequence ends with a memory form of MOV\u2026",
+      "file": "data/docs/v1/full/supplemental/ea/README.md",
+      "source": "v1/full/supplemental/ea/README.md"
+    },
+    {
+      "slug": "v1-full-supplemental-handler-readme",
+      "title": "Exception-handler supplemental pair",
+      "description": "Vector 0 targets ADD4S within the loaded sequence. Continue through the handler and its LAHF/AND observation. Physical replay needs\u2026",
+      "file": "data/docs/v1/full/supplemental/handler/README.md",
+      "source": "v1/full/supplemental/handler/README.md"
+    },
+    {
+      "slug": "v1-full-supplemental-hlt-readme",
+      "title": "NEC V30 HLT wake-up timing",
+      "description": "These six hardware captures compare how quickly the V30 resumes prefetching when INTR arrives during a code fetch. The processor executes a single F4\u2026",
+      "file": "data/docs/v1/full/supplemental/hlt/README.md",
+      "source": "v1/full/supplemental/hlt/README.md"
+    },
+    {
+      "slug": "v1-full-supplemental-k-selection-readme",
+      "title": "NEC V30 V1 K-selection and CWD regressions",
+      "description": "Directed hardware tests for interactions between decimal adjustment, bit-mask generation and CWD, exercising all 16 native microcode K-read sites.\u2026",
+      "file": "data/docs/v1/full/supplemental/k_selection/README.md",
+      "source": "v1/full/supplemental/k_selection/README.md"
+    },
+    {
+      "slug": "v1-full-supplemental-large-counts-readme",
+      "title": "Large-count shift, rotate and ENTER tests",
+      "description": "Single-instruction tests using counts beyond the randomized core range (156 tests in 33 files, MOO 1.2 / collection 1.0, 43,644 clocks):",
+      "file": "data/docs/v1/full/supplemental/large_counts/README.md",
+      "source": "v1/full/supplemental/large_counts/README.md"
+    },
+    {
+      "slug": "v1-full-supplemental-sequences-readme",
+      "title": "Instruction-sequence regressions",
+      "description": "Multi-instruction sequences testing stale internal temporaries, flag forwarding, prefix cleanup, stack SP updates, back-to-back I/O ordering, and raw\u2026",
+      "file": "data/docs/v1/full/supplemental/sequences/README.md",
+      "source": "v1/full/supplemental/sequences/README.md"
+    },
+    {
+      "slug": "v1-full-supplemental-tin-readme",
+      "title": "Timed supplemental pairs",
+      "description": "Replay the complete CYCL INTR/NMI/TEST waveform and initial TF. Scheduled inputs may interrupt a sequence before its final instruction. WAIT holds\u2026",
+      "file": "data/docs/v1/full/supplemental/tin/README.md",
+      "source": "v1/full/supplemental/tin/README.md"
+    },
+    {
+      "slug": "v1-full-tin-rep-prefix-readme",
+      "title": "V30 interrupted REP prefixes",
+      "description": "Directed V30 tests for restarting an interrupted REP string instruction. This subset uses MOO 1.2 and contains 12,900 tests in 10 files, with 1,130\u2026",
+      "file": "data/docs/v1/full/tin_rep_prefix/README.md",
+      "source": "v1/full/tin_rep_prefix/README.md"
+    },
+    {
+      "slug": "v1-full-undefined-readme",
+      "title": "NEC V30 V1 undefined forms",
+      "description": "Hardware captures of undefined encodings, direct microcode continuations, and out-of-range operand forms. This covers a selected set of interesting\u2026",
+      "file": "data/docs/v1/full/undefined/README.md",
+      "source": "v1/full/undefined/README.md"
+    },
+    {
+      "slug": "v1-full-undefined-index",
+      "title": "Undefined-form test index",
+      "description": "See index.csv for individual cases and index.json for file hashes.",
+      "file": "data/docs/v1/full/undefined/INDEX.md",
+      "source": "v1/full/undefined/INDEX.md"
+    },
+    {
+      "slug": "v1-full-undefined-core-readme",
+      "title": "V30 undefined core",
+      "description": "Short undefined-form captures, including instruction pairs and longer setup sequences where needed to initialize hidden state. Execute the complete\u2026",
+      "file": "data/docs/v1/full/undefined/core/README.md",
+      "source": "v1/full/undefined/core/README.md"
+    },
+    {
+      "slug": "v1-full-undefined-tin-readme",
+      "title": "Timed undocumented F1/REP probes",
+      "description": "Reproduce the recorded INTR/NMI edge and inspect LOCK plus the saved REP restart IP. These are undocumented-encoding observations, kept separate from\u2026",
+      "file": "data/docs/v1/full/undefined/tin/README.md",
+      "source": "v1/full/undefined/tin/README.md"
+    }
+  ]
+}

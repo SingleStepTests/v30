@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "title": "NEC V30 V1 test suites",
+  "cpu": "v30",
+  "repository": "https://github.com/SingleStepTests/v30",
+  "isa_csv": "v30.csv",
+  "suites": [
+    {
+      "path": "v1/full",
+      "title": "V1 Full",
+      "description": "Complete NEC V30 V1 test corpus: core, TIN, WAIT, supplemental, and undefined."
+    }
+  ],
+  "directories": [
+    {
+      "path": "v1/full/core",
+      "description": "Main single-instruction tests across the native V30 instruction set, plus directed arithmetic and packed-BCD boundary cases."
+    },
+    {
+      "path": "v1/full/tin_cycle",
+      "description": "Cycle-timed TF, INTR, and NMI interrupt injection, including early NMI and paired HLT captures."
+    },
+    {
+      "path": "v1/full/tin_instruction",
+      "description": "Instruction-stepped TF, INTR, and NMI established before instruction entry."
+    },
+    {
+      "path": "v1/full/tin_rep_prefix",
+      "description": "Interrupted REP string instructions testing prefix-class restart rewind, duplicate prefixes, and CX=0/1 boundaries."
+    },
+    {
+      "path": "v1/full/wait",
+      "title": "WAIT",
+      "description": "WAIT/POLL waveforms, interrupt entry, prefixes, and single-step trap (TF) interaction."
+    },
+    {
+      "path": "v1/full/supplemental",
+      "description": "Multi-instruction sequences, large-count edge cases, microcode K-read checks, and timing probes that don't fit in the core suite."
+    },
+    {
+      "path": "v1/full/undefined",
+      "description": "Hardware captures of undefined opcodes, microcode continuation slots, and out-of-range operand forms."
+    },
+    {
+      "path": "v1/full/supplemental/large_counts",
+      "description": "Single-instruction shifts and rotates with counts 64–255, plus ENTER nesting levels 31–255."
+    },
+    {
+      "path": "v1/full/supplemental/sequences",
+      "description": "Multi-instruction sequences testing stale temporary registers, flag forwarding, prefix cleanup, stack updates, BCD adjustments, and raw POPF/IRET flags."
+    },
+    {
+      "path": "v1/full/supplemental/k_selection",
+      "description": "Decimal-adjustment and bit-mask instructions followed by CWD to expose stale values across all 16 native microcode K-read sites."
+    },
+    {
+      "path": "v1/full/supplemental/ea",
+      "description": "Effective address timing across prefetch queue refills, back-to-back fetches, byte displacements, and split word accesses."
+    },
+    {
+      "path": "v1/full/supplemental/hlt",
+      "description": "HLT wake-up timing at odd and even IP with INTR asserted at three phases of a code fetch."
+    },
+    {
+      "path": "v1/full/supplemental/tin",
+      "description": "Interrupt shadows (MOV SS, STI, POPF), interrupted adjacent REP pairs, raw TF-setting flags, and timed WAIT sequences."
+    },
+    {
+      "path": "v1/full/supplemental/handler",
+      "description": "Faulting IDIV jumping via vector 0 directly into zero-operand ADD4S to test continuation inside an exception handler."
+    },
+    {
+      "path": "v1/full/undefined/core",
+      "description": "Short captures of undefined encodings, setup/consumer pairs, 8F register-form matrix, and direct microcode continuations."
+    },
+    {
+      "path": "v1/full/undefined/long",
+      "description": "Five long-running captures (65K to ~1M cycles) of packed BCD and bit-field undefined forms kept separate for quick runs."
+    },
+    {
+      "path": "v1/full/undefined/tin",
+      "description": "Timed TF, INTR, and NMI interrupts during REP MOVSB combined with the undocumented F1 prefix."
+    }
+  ],
+  "documents": [
+    {
+      "file": "README.md",
+      "title": "NEC V30 Test Suite Overview"
+    },
+    {
+      "file": "v1/README.md",
+      "title": "NEC V30 V1 Overview"
+    },
+    {
+      "file": "v1/full/README.md",
+      "title": "V1 Full Suite",
+      "description": "Complete NEC V30 V1 hardware captures across core, TIN, WAIT, supplemental, and undefined suites."
+    },
+    {
+      "glob": "docs/*.md",
+      "exclude": ["docs/undefined.md"]
+    },
+    "v1/full/supplemental/README.md",
+    "v1/full/supplemental/INDEX.md",
+    "v1/full/supplemental/*/README.md",
+    "v1/full/tin_rep_prefix/README.md",
+    "v1/full/undefined/README.md",
+    "v1/full/undefined/INDEX.md",
+    "v1/full/undefined/*/README.md"
+  ]
+}

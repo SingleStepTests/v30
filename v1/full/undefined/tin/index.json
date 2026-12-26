@@ -1,0 +1,14 @@
+{
+  "cpu": "V30",
+  "suite": "1.0",
+  "format": "MOO 1.2",
+  "files": [
+    {
+      "file": "A4.MOO.gz",
+      "tests": 16,
+      "cycles": 1268,
+      "sha256": "ca33a81423b9d65d0eceb19a00928df3df113dbe7ab3c0706953739f1cba31d6",
+      "description": "Testing interrupted REP MOVSB with undocumented F1 prefix (LOCK pin and restart IP with INTR/NMI at +2 and +8 clocks)."
+    }
+  ]
+}

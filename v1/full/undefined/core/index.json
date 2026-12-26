@@ -1,0 +1,231 @@
+{
+  "cpu": "V30",
+  "suite": "1.0",
+  "format": "MOO 1.2",
+  "files": [
+    {
+      "file": "0F21.MOO.gz",
+      "tests": 10,
+      "cycles": 550,
+      "sha256": "9fd9b266396f007d68f2c149ef5a437d734c11588b470c537f79b14635815d5a",
+      "description": "Testing ADD4S continuation (0F21) after decimal setup and after positive/negative IMUL."
+    },
+    {
+      "file": "0F23.MOO.gz",
+      "tests": 2,
+      "cycles": 100,
+      "sha256": "fc377403820aa60231bb0ac0f4b6253a5d8541eb4f701501240136b07621d10f",
+      "description": "Testing SUB4S continuation (0F23) after decimal setup."
+    },
+    {
+      "file": "0F24.MOO.gz",
+      "tests": 2,
+      "cycles": 141,
+      "sha256": "c034dfa67d5441be3bc190c0a1bbafb60f92563b87ec8366745cfc0b43c7c853",
+      "description": "Testing ALU4S decoder-hole opcode (0F24) after decimal setup."
+    },
+    {
+      "file": "0F25.MOO.gz",
+      "tests": 2,
+      "cycles": 100,
+      "sha256": "8c01301fe16f8bcf5e365adba0b2546612aa0c7d0277936c405845f162d897f3",
+      "description": "Testing ALU4S continuation (0F25) after decimal setup."
+    },
+    {
+      "file": "0F27.MOO.gz",
+      "tests": 2,
+      "cycles": 100,
+      "sha256": "fa897a475d4e39fcad5a1538ba0ecbe1ae24c5f650808b82c754d4b1bf407b5b",
+      "description": "Testing CMP4S continuation (0F27) after decimal setup."
+    },
+    {
+      "file": "0F30.MOO.gz",
+      "tests": 1,
+      "cycles": 95,
+      "sha256": "88e7aa1f03f49d1798e7de1d0a3daa7668652c3339c70c1658908b530812e8b1",
+      "description": "Testing undefined opcode 0F30 (falls through to 0F31 BINS, reg form C1)."
+    },
+    {
+      "file": "0F31.MOO.gz",
+      "tests": 2,
+      "cycles": 429,
+      "sha256": "06ebca33ccf4432c887b211fae2e74f8b7348d623d9fb50832b90bc20d129d71",
+      "description": "Testing undefined 0F31 memory form after explicit PUSHF OPR setup, plus standalone 0F31 C1."
+    },
+    {
+      "file": "0F32.MOO.gz",
+      "tests": 1,
+      "cycles": 73,
+      "sha256": "ed24a07a73631553c50adfc88a91ea1a43b3de896ffa26dd3eb9bd45136a18c0",
+      "description": "Testing undefined opcode 0F32 (falls through to 0F33 BEXT, reg form C1)."
+    },
+    {
+      "file": "0F34.MOO.gz",
+      "tests": 23,
+      "cycles": 1783,
+      "sha256": "b7a3ee07213abb2c789dedb9ebec26c6f9018870503ddac50eed0cf263bc2079",
+      "description": "Testing BEXT continuation (0F34) with loop count seeded via JCXZ and temporary setup via MUL."
+    },
+    {
+      "file": "0F35.MOO.gz",
+      "tests": 1,
+      "cycles": 171,
+      "sha256": "04ceadda6378741ab291aa22df9e6f82b123c88d959a07f59aded41a7e1cf82e",
+      "description": "Testing undefined opcode 0F35 (falls through to 0F39 BINS imm8, with explicit immediate byte 90h)."
+    },
+    {
+      "file": "0F36.MOO.gz",
+      "tests": 1,
+      "cycles": 155,
+      "sha256": "21d2e2d4deb015b6bc411df1bbf322a45d734635cf2e3d3820b056ca835fc97c",
+      "description": "Testing undefined opcode 0F36 (falls through to 0F39 BINS imm8, with explicit immediate byte 90h)."
+    },
+    {
+      "file": "0F37.MOO.gz",
+      "tests": 1,
+      "cycles": 139,
+      "sha256": "25a7c780696d2c8dee5cc46c7d7d278ddf195ee3e28f7b8ec4b7d04d42beac9a",
+      "description": "Testing undefined opcode 0F37 (falls through to 0F39 BINS imm8, with explicit immediate byte 90h)."
+    },
+    {
+      "file": "0F38.MOO.gz",
+      "tests": 1,
+      "cycles": 123,
+      "sha256": "d068ae18cd11fc32599bc9e1c916f9a08a8fb33195b64ef2202200cea039ffdf",
+      "description": "Testing undefined opcode 0F38 (falls through to 0F39 BINS imm8, with explicit immediate byte 90h)."
+    },
+    {
+      "file": "0F39.MOO.gz",
+      "tests": 1,
+      "cycles": 300,
+      "sha256": "802c000d4080977bd0ab45b4541363ca71bb06cde1a3dc612a8dcedfe2b5d868",
+      "description": "Testing undefined 0F39 [BX] memory form after explicit PUSHF OPR setup."
+    },
+    {
+      "file": "0F3B.MOO.gz",
+      "tests": 1,
+      "cycles": 63,
+      "sha256": "c61a1d166563c4cd927486b233f78666957779a3695065428576350bb6e975f5",
+      "description": "Testing undefined 0F3B [BX] memory form after explicit PUSHF OPR setup."
+    },
+    {
+      "file": "0F3C.MOO.gz",
+      "tests": 17,
+      "cycles": 1397,
+      "sha256": "6488e074c1e2b92026ce5f9ef70133c049d550db0de9b2d7c8d378dd63b0bf27",
+      "description": "Testing aliased BEXT continuation (0F3C) with loop count seeded via JCXZ and temporary setup via MUL."
+    },
+    {
+      "file": "63.MOO.gz",
+      "tests": 2,
+      "cycles": 120,
+      "sha256": "e5fb22478fa3b605e467469df4b52d1f01d70d853dd717c5fcdc9c2cb655ac8b",
+      "description": "Testing undefined opcode 63 (memory ModR/M 07 and register ModR/M C0 forms)."
+    },
+    {
+      "file": "8C.MOO.gz",
+      "tests": 4,
+      "cycles": 36,
+      "sha256": "9785f5b4ed414f126ea7e8de3774924006dafa5eced5f6b9de7b56ffe1444bb1",
+      "description": "Testing reserved segment selectors (/4–/7) in MOV reg,sreg."
+    },
+    {
+      "file": "8D.MOO.gz",
+      "tests": 65,
+      "cycles": 2452,
+      "sha256": "d141f32d40d25d5d715da6ef856ec4fc971e3c047361d1914b331525b18fbb1c",
+      "description": "Testing register-form LEA exposing prepared internal arithmetic/address operands."
+    },
+    {
+      "file": "8E.MOO.gz",
+      "tests": 4,
+      "cycles": 36,
+      "sha256": "0c91d20afdf8b24b16c1d581701888dc51238f07752241fe596ab4912d353bfc",
+      "description": "Testing reserved segment selectors (/4–/7) in MOV sreg,reg."
+    },
+    {
+      "file": "8F.MOO.gz",
+      "tests": 1063,
+      "cycles": 45294,
+      "sha256": "03055a94e9122e49c51a1ac21ff058c145008066757cfae5e2ac90edcb69571b",
+      "description": "Testing undefined POP (8F) register forms and reserved selectors, including deferred-read effects on following instructions."
+    },
+    {
+      "file": "D6.MOO.gz",
+      "tests": 4,
+      "cycles": 120,
+      "sha256": "360a8e1f23743bf7b085e5ea1a83f42f60515e591e748c6be69ba7080f829aef",
+      "description": "Testing undocumented XLAT alias (D6)."
+    },
+    {
+      "file": "F6.1.MOO.gz",
+      "tests": 2,
+      "cycles": 31,
+      "sha256": "ded81d4023a8fd0f6dbfb5c86ec8398efc700751b8920cd09b77a734959b0ab9",
+      "description": "Testing undocumented byte TEST alias (F6 /1) with memory and register operands."
+    },
+    {
+      "file": "F7.1.MOO.gz",
+      "tests": 2,
+      "cycles": 33,
+      "sha256": "8e81c7409653f88d674b9c23fc4a23993cabbd8b05d64fce28ad3a768cb017d6",
+      "description": "Testing undocumented word TEST alias (F7 /1) with memory and register operands."
+    },
+    {
+      "file": "FE.2.MOO.gz",
+      "tests": 4,
+      "cycles": 133,
+      "sha256": "2290d8c2ec243b55438edb44a4a12bf56deb50d70b45ea6ef16c2db9ea15ddba",
+      "description": "Testing undefined 8-bit group FE /2 (CALL) with and without operand setup."
+    },
+    {
+      "file": "FE.3.MOO.gz",
+      "tests": 1,
+      "cycles": 47,
+      "sha256": "e4b68f5fb30cfe632274b843e6d72722d52d5256ca79a44df5b77ffb498f1eb8",
+      "description": "Testing undefined 8-bit group FE /3 (CALLF) with memory operand."
+    },
+    {
+      "file": "FE.4.MOO.gz",
+      "tests": 4,
+      "cycles": 109,
+      "sha256": "cc8417e2c8ea00d8a1e65ff5a243865ae0af86e8f1f58df1e875462d79b32e9a",
+      "description": "Testing undefined 8-bit group FE /4 (JMP) with and without operand setup."
+    },
+    {
+      "file": "FE.5.MOO.gz",
+      "tests": 1,
+      "cycles": 34,
+      "sha256": "246293ae535e81871ab9db91af6989a00868e9b293936c0f1f02fb197c402faf",
+      "description": "Testing undefined 8-bit group FE /5 (JMPF) with memory operand."
+    },
+    {
+      "file": "FE.6.MOO.gz",
+      "tests": 4,
+      "cycles": 119,
+      "sha256": "0060d6779404af9cf21ead8b6a1b80a7803c7bb45a8311be596cf912d60ed0a3",
+      "description": "Testing undefined 8-bit group FE /6 (PUSH) with and without operand setup."
+    },
+    {
+      "file": "FE.7.MOO.gz",
+      "tests": 4,
+      "cycles": 119,
+      "sha256": "013f6d5cd5d511bd63526da5bd8624d53eba2b7dcb79dc7232100f50827900c1",
+      "description": "Testing undefined 8-bit group FE /7 (PUSH) with and without operand setup."
+    },
+    {
+      "file": "FF.0.MOO.gz",
+      "tests": 8,
+      "cycles": 210,
+      "sha256": "84b10a34707e1f5f700c809486f3b31afec0559c4312838a787d01c9683fb608",
+      "description": "Testing undocumented F1 prefix on memory INC (LOCK pin behavior, including after CLC)."
+    },
+    {
+      "file": "FF.7.MOO.gz",
+      "tests": 1,
+      "cycles": 16,
+      "sha256": "89a6ffc85ab4c55fb235e593ddcc5b32fef0a6538b635bf89b6392eeb17435d3",
+      "description": "Testing undocumented group FF /7 (PUSH) with register operand."
+    }
+  ]
+}

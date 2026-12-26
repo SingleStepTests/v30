@@ -1,0 +1,97 @@
+filename,test_number,case_id,encoding,ip,queue,modrm_qs,first_operand_t1,code_t1_before_operand,operand_cycles,cycles,flags_mask
+01.MOO.gz,0,rmw-q0-odd0,hex F8 90 01 07,0x0100,empty,11,16,0 4 8 12,R@30200h(16) W@30200h(24),28,FFFF
+01.MOO.gz,1,rmw-q0-odd1,hex F8 90 01 07,0x0101,empty,13,18,0 4 8 12,R@30200h(18) W@30200h(26),30,FFFF
+01.MOO.gz,2,rmw-q1-odd0,hex F8 90 01 07,0x0100,hex F8 90 01 07 90 90,6,12,4 8,R@30200h(12) W@30200h(20),24,FFFF
+01.MOO.gz,3,rmw-q1-odd1,hex F8 90 01 07,0x0101,hex F8 90 01 07 90,6,10,2,R@30200h(10) W@30200h(18),22,FFFF
+01.MOO.gz,4,rmw-back-to-back-q0-odd0,hex 90 90 01 07,0x0100,empty,12,16,0 4 8 12,R@30200h(16) W@30200h(24),28,FFFF
+01.MOO.gz,5,rmw-back-to-back-q0-odd1,hex 90 90 01 07,0x0101,empty,13,18,0 4 8 12,R@30200h(18) W@30200h(26),30,FFFF
+01.MOO.gz,6,disp8-rmw-q0-odd0,hex 90 90 01 47 20,0x0100,empty,12,18,0 4 8 12,R@30220h(18) W@30220h(26),30,FFFF
+01.MOO.gz,7,disp8-rmw-q0-odd1,hex 90 90 01 47 20,0x0101,empty,13,20,0 4 8 12 16,R@30220h(20) W@30220h(28),32,FFFF
+89.MOO.gz,0,store-ax-q0-odd0,hex F8 90 89 07,0x0100,empty,11,16,0 4 8 12,W@30200h(16),20,FFFF
+89.MOO.gz,1,store-ax-q0-odd1,hex F8 90 89 07,0x0101,empty,13,20,0 4 8 12 16,W@30200h(20),24,FFFF
+89.MOO.gz,2,store-ax-q1-odd0,hex F8 90 89 07,0x0100,hex F8 90 89 07 90 90,6,12,4 8,W@30200h(12),16,FFFF
+89.MOO.gz,3,store-ax-q1-odd1,hex F8 90 89 07,0x0101,hex F8 90 89 07 90,6,13,2 9,W@30200h(13),17,FFFF
+89.MOO.gz,4,store-ax-back-to-back-q0-odd0,hex 90 90 89 07,0x0100,empty,12,18,0 4 8 12,W@30200h(18),22,FFFF
+89.MOO.gz,5,store-ax-back-to-back-q0-odd1,hex 90 90 89 07,0x0101,empty,13,20,0 4 8 12 16,W@30200h(20),24,FFFF
+8A.MOO.gz,0,byte-q0-odd0,hex F8 90 8A 07,0x0100,empty,11,16,0 4 8 12,R@30200h(16),22,FFFF
+8A.MOO.gz,1,byte-q0-odd1,hex F8 90 8A 07,0x0101,empty,13,18,0 4 8 12,R@30200h(18),24,FFFF
+8A.MOO.gz,2,byte-q1-odd0,hex F8 90 8A 07,0x0100,hex F8 90 8A 07 90 90,6,12,4 8,R@30200h(12),18,FFFF
+8A.MOO.gz,3,byte-q1-odd1,hex F8 90 8A 07,0x0101,hex F8 90 8A 07 90,6,10,2,R@30200h(10),16,FFFF
+8A.MOO.gz,4,byte-back-to-back-q0-odd0,hex 90 90 8A 07,0x0100,empty,12,16,0 4 8 12,R@30200h(16),22,FFFF
+8A.MOO.gz,5,byte-back-to-back-q0-odd1,hex 90 90 8A 07,0x0101,empty,13,18,0 4 8 12,R@30200h(18),24,FFFF
+8A.MOO.gz,6,disp8-byte-q0-odd0,hex 90 90 8A 47 FE,0x0100,empty,12,18,0 4 8 12,R@301FEh(18),24,FFFF
+8A.MOO.gz,7,disp8-byte-q0-odd1,hex 90 90 8A 47 FE,0x0101,empty,13,20,0 4 8 12 16,R@301FEh(20),26,FFFF
+8B.MOO.gz,0,phase-early-q0-odd0,hex F8 F8 8B 07,0x0100,empty,10,16,0 4 8 12,R@30200h(16),22,FFFF
+8B.MOO.gz,1,phase-early-q0-odd1,hex F8 F8 8B 07,0x0101,empty,13,18,0 4 8 12,R@30200h(18),24,FFFF
+8B.MOO.gz,2,phase-early-q1-odd0,hex F8 F8 8B 07,0x0100,hex F8 F8 8B 07 90 90,5,10,4,R@30200h(10),16,FFFF
+8B.MOO.gz,3,phase-early-q1-odd1,hex F8 F8 8B 07,0x0101,hex F8 F8 8B 07 90,5,10,2 6,R@30200h(10),16,FFFF
+8B.MOO.gz,4,phase-hit-q0-odd0,hex F8 90 8B 07,0x0100,empty,11,16,0 4 8 12,R@30200h(16),22,FFFF
+8B.MOO.gz,5,phase-hit-q0-odd1,hex F8 90 8B 07,0x0101,empty,13,18,0 4 8 12,R@30200h(18),24,FFFF
+8B.MOO.gz,6,phase-hit-q1-odd0,hex F8 90 8B 07,0x0100,hex F8 90 8B 07 90 90,6,12,4 8,R@30200h(12),18,FFFF
+8B.MOO.gz,7,phase-hit-q1-odd1,hex F8 90 8B 07,0x0101,hex F8 90 8B 07 90,6,10,2,R@30200h(10),16,FFFF
+8B.MOO.gz,8,phase-reverse-q0-odd0,hex 90 F8 8B 07,0x0100,empty,11,16,0 4 8 12,R@30200h(16),22,FFFF
+8B.MOO.gz,9,phase-reverse-q0-odd1,hex 90 F8 8B 07,0x0101,empty,13,18,0 4 8 12,R@30200h(18),24,FFFF
+8B.MOO.gz,10,phase-reverse-q1-odd0,hex 90 F8 8B 07,0x0100,hex 90 F8 8B 07 90 90,6,11,5,R@30200h(11),17,FFFF
+8B.MOO.gz,11,phase-reverse-q1-odd1,hex 90 F8 8B 07,0x0101,hex 90 F8 8B 07 90,6,10,2,R@30200h(10),16,FFFF
+8B.MOO.gz,12,phase-late-q0-odd0,hex 90 90 8B 07,0x0100,empty,12,16,0 4 8 12,R@30200h(16),22,FFFF
+8B.MOO.gz,13,phase-late-q0-odd1,hex 90 90 8B 07,0x0101,empty,13,18,0 4 8 12,R@30200h(18),24,FFFF
+8B.MOO.gz,14,phase-late-q1-odd0,hex 90 90 8B 07,0x0100,hex 90 90 8B 07 90 90,7,13,5 9,R@30200h(13),19,FFFF
+8B.MOO.gz,15,phase-late-q1-odd1,hex 90 90 8B 07,0x0101,hex 90 90 8B 07 90,7,13,2 9,R@30200h(13),19,FFFF
+8B.MOO.gz,16,no-nop-q0-odd0,hex F8 9E 8B 07,0x0100,empty,11,16,0 4 8 12,R@30200h(16),22,FFFF
+8B.MOO.gz,17,no-nop-q0-odd1,hex F8 9E 8B 07,0x0101,empty,13,18,0 4 8 12,R@30200h(18),24,FFFF
+8B.MOO.gz,18,no-nop-q1-odd0,hex F8 9E 8B 07,0x0100,hex F8 9E 8B 07 90 90,6,12,4 8,R@30200h(12),18,FFFF
+8B.MOO.gz,19,no-nop-q1-odd1,hex F8 9E 8B 07,0x0101,hex F8 9E 8B 07 90,6,10,2,R@30200h(10),16,FFFF
+8B.MOO.gz,20,even-hit-q0-odd0,hex F8 90 F8 8B 07,0x0100,empty,13,18,0 4 8 12,R@30200h(18),24,FFFF
+8B.MOO.gz,21,even-hit-q0-odd1,hex F8 90 F8 8B 07,0x0101,empty,15,20,0 4 8 12 16,R@30200h(20),26,FFFF
+8B.MOO.gz,22,even-hit-q1-odd0,hex F8 90 F8 8B 07,0x0100,hex F8 90 F8 8B 07 90,8,12,4,R@30200h(12),18,FFFF
+8B.MOO.gz,23,even-hit-q1-odd1,hex F8 90 F8 8B 07,0x0101,hex F8 90 F8 8B 07,8,13,2 9,R@30200h(13),19,FFFF
+8B.MOO.gz,24,later-hit-q0-odd0,hex F8 F8 90 F8 8B 07,0x0100,empty,15,20,0 4 8 12 16,R@30200h(20),26,FFFF
+8B.MOO.gz,25,later-hit-q0-odd1,hex F8 F8 90 F8 8B 07,0x0101,empty,17,22,0 4 8 12 16,R@30200h(22),28,FFFF
+8B.MOO.gz,26,later-hit-q1-odd0,hex F8 F8 90 F8 8B 07,0x0100,hex F8 F8 90 F8 8B 07,10,15,4 11,R@30200h(15),21,FFFF
+8B.MOO.gz,27,later-hit-q1-odd1,hex F8 F8 90 F8 8B 07,0x0101,hex F8 F8 90 F8 8B,10,14,2 6,R@30200h(14),20,FFFF
+8B.MOO.gz,28,later-control-q0-odd0,hex F8 90 F8 F8 8B 07,0x0100,empty,15,20,0 4 8 12 16,R@30200h(20),26,FFFF
+8B.MOO.gz,29,later-control-q0-odd1,hex F8 90 F8 F8 8B 07,0x0101,empty,17,22,0 4 8 12 16,R@30200h(22),28,FFFF
+8B.MOO.gz,30,later-control-q1-odd0,hex F8 90 F8 F8 8B 07,0x0100,hex F8 90 F8 F8 8B 07,10,15,4 11,R@30200h(15),21,FFFF
+8B.MOO.gz,31,later-control-q1-odd1,hex F8 90 F8 F8 8B 07,0x0101,hex F8 90 F8 F8 8B,10,15,2 9,R@30200h(15),21,FFFF
+8B.MOO.gz,32,split-word-q0-odd0,hex F8 90 8B 07,0x0100,empty,11,16,0 4 8 12,R@30201h(16) R@30202h(20),26,FFFF
+8B.MOO.gz,33,split-word-q0-odd1,hex F8 90 8B 07,0x0101,empty,13,18,0 4 8 12,R@30201h(18) R@30202h(22),28,FFFF
+8B.MOO.gz,34,split-word-q1-odd0,hex F8 90 8B 07,0x0100,hex F8 90 8B 07 90 90,6,12,4 8,R@30201h(12) R@30202h(16),22,FFFF
+8B.MOO.gz,35,split-word-q1-odd1,hex F8 90 8B 07,0x0101,hex F8 90 8B 07 90,6,10,2,R@30201h(10) R@30202h(14),20,FFFF
+8B.MOO.gz,36,indexed-q0-odd0,hex F8 90 8B 00,0x0100,empty,11,16,0 4 8 12,R@30620h(16),22,FFFF
+8B.MOO.gz,37,indexed-q0-odd1,hex F8 90 8B 00,0x0101,empty,13,18,0 4 8 12,R@30620h(18),24,FFFF
+8B.MOO.gz,38,indexed-q1-odd0,hex F8 90 8B 00,0x0100,hex F8 90 8B 00 90 90,6,12,4 8,R@30620h(12),18,FFFF
+8B.MOO.gz,39,indexed-q1-odd1,hex F8 90 8B 00,0x0101,hex F8 90 8B 00 90,6,10,2,R@30620h(10),16,FFFF
+8B.MOO.gz,40,stack-q0-odd0,hex F8 90 8B 03,0x0100,empty,11,16,0 4 8 12,R@20A20h(16),22,FFFF
+8B.MOO.gz,41,stack-q0-odd1,hex F8 90 8B 03,0x0101,empty,13,18,0 4 8 12,R@20A20h(18),24,FFFF
+8B.MOO.gz,42,stack-q1-odd0,hex F8 90 8B 03,0x0100,hex F8 90 8B 03 90 90,6,12,4 8,R@20A20h(12),18,FFFF
+8B.MOO.gz,43,stack-q1-odd1,hex F8 90 8B 03,0x0101,hex F8 90 8B 03 90,6,10,2,R@20A20h(10),16,FFFF
+8B.MOO.gz,44,disp8-q0-odd0,hex F8 90 8B 47 00,0x0100,empty,11,18,0 4 8 12,R@30200h(18),24,FFFF
+8B.MOO.gz,45,disp8-q0-odd1,hex F8 90 8B 47 00,0x0101,empty,13,20,0 4 8 12 16,R@30200h(20),26,FFFF
+8B.MOO.gz,46,disp8-q1-odd0,hex F8 90 8B 47 00,0x0100,hex F8 90 8B 47 00 90,6,12,4 8,R@30200h(12),18,FFFF
+8B.MOO.gz,47,disp8-q1-odd1,hex F8 90 8B 47 00,0x0101,hex F8 90 8B 47 00,6,13,2 9,R@30200h(13),19,FFFF
+8B.MOO.gz,48,empty-odd-q0-odd0,hex D5 0A 8B 07,0x0100,empty,14,20,0 4 8 12 16,R@30200h(20),26,F7EE
+8B.MOO.gz,49,empty-odd-q0-odd1,hex D5 0A 8B 07,0x0101,empty,16,20,0 4 8 12,R@30200h(20),26,F7EE
+8B.MOO.gz,50,empty-odd-q1-odd0,hex D5 0A 8B 07,0x0100,hex D5 0A 8B 07 90 90,9,15,4 11,R@30200h(15),21,F7EE
+8B.MOO.gz,51,empty-odd-q1-odd1,hex D5 0A 8B 07,0x0101,hex D5 0A 8B 07 90,9,14,2 10,R@30200h(14),20,F7EE
+8B.MOO.gz,52,empty-even-q0-odd0,hex D5 0A F8 8B 07,0x0100,empty,16,20,0 4 8 12,R@30200h(20),26,F7EF
+8B.MOO.gz,53,empty-even-q0-odd1,hex D5 0A F8 8B 07,0x0101,empty,18,23,0 4 8 12 19,R@30200h(23),29,F7EF
+8B.MOO.gz,54,empty-even-q1-odd0,hex D5 0A F8 8B 07,0x0100,hex D5 0A F8 8B 07 90,11,16,4 12,R@30200h(16),22,F7EF
+8B.MOO.gz,55,empty-even-q1-odd1,hex D5 0A F8 8B 07,0x0101,hex D5 0A F8 8B 07,11,16,2 10,R@30200h(16),22,F7EF
+8B.MOO.gz,56,split-word-back-to-back-q0-odd0,hex 90 90 8B 07,0x0100,empty,12,16,0 4 8 12,R@30201h(16) R@30202h(20),26,FFFF
+8B.MOO.gz,57,split-word-back-to-back-q0-odd1,hex 90 90 8B 07,0x0101,empty,13,18,0 4 8 12,R@30201h(18) R@30202h(22),28,FFFF
+8B.MOO.gz,58,indexed-back-to-back-q0-odd0,hex 90 90 8B 00,0x0100,empty,12,16,0 4 8 12,R@30620h(16),22,FFFF
+8B.MOO.gz,59,indexed-back-to-back-q0-odd1,hex 90 90 8B 00,0x0101,empty,13,18,0 4 8 12,R@30620h(18),24,FFFF
+8B.MOO.gz,60,stack-back-to-back-q0-odd0,hex 90 90 8B 03,0x0100,empty,12,16,0 4 8 12,R@20A20h(16),22,FFFF
+8B.MOO.gz,61,stack-back-to-back-q0-odd1,hex 90 90 8B 03,0x0101,empty,13,18,0 4 8 12,R@20A20h(18),24,FFFF
+8B.MOO.gz,62,disp8-back-to-back-q0-odd0,hex 90 90 8B 47 00,0x0100,empty,12,18,0 4 8 12,R@30200h(18),24,FFFF
+8B.MOO.gz,63,disp8-back-to-back-q0-odd1,hex 90 90 8B 47 00,0x0101,empty,13,20,0 4 8 12 16,R@30200h(20),26,FFFF
+8B.MOO.gz,64,disp8-split-q0-odd0,hex 90 90 8B 47 01,0x0100,empty,12,18,0 4 8 12,R@30201h(18) R@30202h(22),28,FFFF
+8B.MOO.gz,65,disp8-split-q0-odd1,hex 90 90 8B 47 01,0x0101,empty,13,20,0 4 8 12 16,R@30201h(20) R@30202h(24),30,FFFF
+8C.MOO.gz,0,store-seg-q0-odd0,hex F8 90 8C 1F,0x0100,empty,11,16,0 4 8 12,W@30200h(16),20,FFFF
+8C.MOO.gz,1,store-seg-q0-odd1,hex F8 90 8C 1F,0x0101,empty,13,18,0 4 8 12,W@30200h(18),22,FFFF
+8C.MOO.gz,2,store-seg-q1-odd0,hex F8 90 8C 1F,0x0100,hex F8 90 8C 1F 90 90,6,12,4 8,W@30200h(12),16,FFFF
+8C.MOO.gz,3,store-seg-q1-odd1,hex F8 90 8C 1F,0x0101,hex F8 90 8C 1F 90,6,10,2,W@30200h(10),14,FFFF
+8C.MOO.gz,4,store-seg-back-to-back-q0-odd0,hex 90 90 8C 1F,0x0100,empty,12,16,0 4 8 12,W@30200h(16),20,FFFF
+8C.MOO.gz,5,store-seg-back-to-back-q0-odd1,hex 90 90 8C 1F,0x0101,empty,13,18,0 4 8 12,W@30200h(18),22,FFFF
+8C.MOO.gz,6,disp8-stack-q0-odd0,hex 90 90 8C 5E C0,0x0100,empty,12,18,0 4 8 12,W@201C0h(18),22,FFFF
+8C.MOO.gz,7,disp8-stack-q0-odd1,hex 90 90 8C 5E C0,0x0101,empty,13,20,0 4 8 12 16,W@201C0h(20),24,FFFF

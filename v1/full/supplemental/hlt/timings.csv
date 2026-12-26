@@ -1,0 +1,7 @@
+filename,test_number,case_id,ip,hlt_qs,second_code_t1,intr_clock,intr_phase,halt_t1,next_code_t1_before_inta,inta1_t1,inta2_t1,vector_read_t1,cycles
+F4.MOO.gz,0,hlt-odd-t2,0x0101,5,4,5,T2,,10,14,21,31,65
+F4.MOO.gz,1,hlt-odd-t3,0x0101,5,4,6,T3,,10,14,21,31,65
+F4.MOO.gz,2,hlt-odd-t4,0x0101,5,4,7,T4,9,12,16,23,33,67
+F4.MOO.gz,3,hlt-even-t2,0x0100,5,4,5,T2,,,12,19,29,63
+F4.MOO.gz,4,hlt-even-t3,0x0100,5,4,6,T3,,11,15,22,32,66
+F4.MOO.gz,5,hlt-even-t4,0x0100,5,4,7,T4,9,12,16,23,33,67

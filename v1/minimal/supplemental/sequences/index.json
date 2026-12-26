@@ -1,0 +1,294 @@
+{
+  "cpu": "V30",
+  "suite": "1.0",
+  "format": "MOO 1.2",
+  "files": [
+    {
+      "file": "01.MOO.gz",
+      "tests": 4,
+      "cycles": 89,
+      "sha256": "26877120b6cd63db021e016780b64511e077fb1391ef689d26fc4b9fa50497f4",
+      "description": "Testing ADD consuming AX and BX modified by a preceding ROL4."
+    },
+    {
+      "file": "04.MOO.gz",
+      "tests": 4,
+      "cycles": 42,
+      "sha256": "977ed5c2cc93052ebfa49a1e09bd5fcfde9ca07ae9672eb4062d1ad005ece878",
+      "description": "Testing byte immediate ADD ignoring stale temporary high bytes left by a word ADD."
+    },
+    {
+      "file": "0F18.MOO.gz",
+      "tests": 16,
+      "cycles": 335,
+      "sha256": "0e0586d31bc59b30a65689ae56a2b2b7702ab03e6dfb7943c2f8e179765e8925",
+      "description": "Testing byte TEST1 preserving BH and ignoring stale word temporary bits, plus bit-mask K-selection after CWD and decimal adjustment."
+    },
+    {
+      "file": "0F1A.MOO.gz",
+      "tests": 4,
+      "cycles": 57,
+      "sha256": "b4889f74b5a01d68d165b8dbfb6161b69a8df70532dcd84ac7da4504769a728b",
+      "description": "Testing byte CLR1 preserving BH and ignoring stale word temporary bits."
+    },
+    {
+      "file": "0F1C.MOO.gz",
+      "tests": 4,
+      "cycles": 54,
+      "sha256": "72a734ce6f6b3ccc3ab935988f70e4092945c25529feb5246f98d8e76a6cd519",
+      "description": "Testing byte SET1 preserving BH and ignoring stale word temporary bits."
+    },
+    {
+      "file": "0F1E.MOO.gz",
+      "tests": 4,
+      "cycles": 54,
+      "sha256": "0a7f766fc0b38917186938ef7cbc72ee819ae28ff53ebb9521400a4a71f3eabf",
+      "description": "Testing byte NOT1 preserving BH and ignoring stale word temporary bits."
+    },
+    {
+      "file": "0F20.MOO.gz",
+      "tests": 20,
+      "cycles": 1002,
+      "sha256": "23b674b04de45af382ed94b89cf6075e9d4fdb4bfa02099c2a7b4f5852ba4261",
+      "description": "Testing ADD4S zero, carry and borrow handling after word ADD, negative IMUL and bit-mask K-state changes."
+    },
+    {
+      "file": "0F22.MOO.gz",
+      "tests": 12,
+      "cycles": 491,
+      "sha256": "e6fc394b16b304c38897e65dcfad8e50bfe7d793fd2bc70712b9b7d96982d10c",
+      "description": "Testing SUB4S zero, carry and borrow handling after word ADD populates internal temporary high bytes."
+    },
+    {
+      "file": "0F26.MOO.gz",
+      "tests": 16,
+      "cycles": 822,
+      "sha256": "6bea9c681f05771b4843104728dea8124869525380ab7c797ad5569831aef851",
+      "description": "Testing CMP4S zero, carry and borrow handling after word ADD and negative IMUL."
+    },
+    {
+      "file": "27.MOO.gz",
+      "tests": 44,
+      "cycles": 426,
+      "sha256": "fcc52131dc6307bf6ebf03de1559b93a4c0321f18970ff7454c5e3d08c826148",
+      "description": "Testing DAA after word ADD leaving nonzero temporary high bytes, plus decimal K-selection after CWD."
+    },
+    {
+      "file": "2F.MOO.gz",
+      "tests": 259,
+      "cycles": 1574,
+      "sha256": "4c1e4e61788903fd373f62c194e5e616ad7c1db5b360c20cdd5af7ca208eee5e",
+      "description": "Testing DAS after ADD AX,AX populates word temporaries across seeded inputs, queue states and alignments."
+    },
+    {
+      "file": "37.MOO.gz",
+      "tests": 24,
+      "cycles": 324,
+      "sha256": "4f6db2ab99a97465338a2d510d6867784a3b1deb03e7721c0e555687bb85d42e",
+      "description": "Testing AAA after word ADD leaving nonzero temporary high bytes."
+    },
+    {
+      "file": "3C.MOO.gz",
+      "tests": 4,
+      "cycles": 42,
+      "sha256": "940bb2f27baec6bec31ae42bd349911f00d32a37a2f7a4393a12b6582099a313",
+      "description": "Testing byte immediate CMP ignoring stale temporary high bytes left by a word ADD."
+    },
+    {
+      "file": "3F.MOO.gz",
+      "tests": 24,
+      "cycles": 324,
+      "sha256": "bf823cf9e9f78b7d30d246935de88de3a2278fe661692f630438848e7719009a",
+      "description": "Testing AAS after word ADD leaving nonzero temporary high bytes."
+    },
+    {
+      "file": "50.MOO.gz",
+      "tests": 8,
+      "cycles": 192,
+      "sha256": "d608eadb21fcb0a016e5369603236c6fe8836352e7ef7a2db517648b67b69a96",
+      "description": "Testing PUSH AX using the updated SP committed by a preceding PUSHF or ENTER."
+    },
+    {
+      "file": "58.MOO.gz",
+      "tests": 4,
+      "cycles": 80,
+      "sha256": "4c7c6a64d279ba46e89fd9e0693de3e9a97fc1b4eaed09e52b1637f32968582c",
+      "description": "Testing POP AX reading the stack word after POPF rather than the popped FLAGS word."
+    },
+    {
+      "file": "5B.MOO.gz",
+      "tests": 4,
+      "cycles": 87,
+      "sha256": "0302bf25029018df84a8ac874da241198478f352c7e237d8097a0b056bb660f6",
+      "description": "Testing POP BX consuming the value and SP restored by an immediately preceding PUSH."
+    },
+    {
+      "file": "6C.MOO.gz",
+      "tests": 16,
+      "cycles": 314,
+      "sha256": "8ceb8c1993d46a0b4196e65da2e1cc12e3ca2cca1592527db8f057eb03b2b041",
+      "description": "Testing non-REP INSB 16-bit address updates after a preceding instruction."
+    },
+    {
+      "file": "6D.MOO.gz",
+      "tests": 8,
+      "cycles": 238,
+      "sha256": "4a625a4687461b51079d73ce66b659baad72a20f5c7d0a401e5efaba088c0576",
+      "description": "Testing non-REP INSW 16-bit address updates after a preceding instruction."
+    },
+    {
+      "file": "6E.MOO.gz",
+      "tests": 16,
+      "cycles": 314,
+      "sha256": "7a69a9bb0d357a3c43d695129dad1ccac2b2a3f3124c606d78224479995f96cb",
+      "description": "Testing non-REP OUTSB 16-bit address updates after a preceding instruction."
+    },
+    {
+      "file": "6F.MOO.gz",
+      "tests": 8,
+      "cycles": 238,
+      "sha256": "8fa0464d212f2684653c9c18e366f279fc1a6b343fa5ea37b52c5c767379b24e",
+      "description": "Testing non-REP OUTSW 16-bit address updates after a preceding instruction."
+    },
+    {
+      "file": "72.MOO.gz",
+      "tests": 8,
+      "cycles": 114,
+      "sha256": "342a81ecea30674b33c53803a99766dfca5e14996bbcfd471b445cb6bc878dc4",
+      "description": "Testing JC consuming decimal-adjust carry (taken and not-taken cases)."
+    },
+    {
+      "file": "74.MOO.gz",
+      "tests": 24,
+      "cycles": 480,
+      "sha256": "55c9453ce4b2d23cd51113729d11e34c643df19d6eed029288dccdb0270692d5",
+      "description": "Testing JZ consuming ZF written by a preceding SAHF, TEST or AAM."
+    },
+    {
+      "file": "75.MOO.gz",
+      "tests": 8,
+      "cycles": 114,
+      "sha256": "9c84744329600a7267d3da69e8ed8b28c945571bc450296d8b197c46710156cb",
+      "description": "Testing JNZ consuming ZF written by a preceding SAHF."
+    },
+    {
+      "file": "8B.MOO.gz",
+      "tests": 20,
+      "cycles": 466,
+      "sha256": "531182de822036414999f8fd6c7f560ce2fbf7efb31562df02badc57ecfd2df8",
+      "description": "Testing MOV load clearing prior segment override, seeing immediate writes, and using updated DI or LEA results."
+    },
+    {
+      "file": "99.MOO.gz",
+      "tests": 8,
+      "cycles": 80,
+      "sha256": "a05db1d800c305401df4b1cadd2aa7498a5069107ea883fdcb4bd8e67732c745",
+      "description": "Testing CWD sign-extending AX after CBW replaces an initially opposite-sign AH."
+    },
+    {
+      "file": "9D.MOO.gz",
+      "tests": 12,
+      "cycles": 138,
+      "sha256": "0978fd5b2738c1d185b84c78d4e74076e6d247c6bbee9607e0c80e88e96b9e12",
+      "description": "Testing POPF loading raw FLAGS with MD=0 and noncanonical reserved bits while staying in native mode."
+    },
+    {
+      "file": "A4.MOO.gz",
+      "tests": 20,
+      "cycles": 723,
+      "sha256": "cabb63083703fb30062c379154c513a4445f8de7de67432d8731ab93b7563340",
+      "description": "Testing MOVSB ignoring stale REP from prior non-string, zero-trip or completed REP instructions, plus back-to-back REP exits."
+    },
+    {
+      "file": "A6.MOO.gz",
+      "tests": 20,
+      "cycles": 790,
+      "sha256": "4e45976b59d9163fd42c06bbcd898e1d49f504ecd0183c30639a11fa6bb0c532",
+      "description": "Testing CMPSB ignoring stale REP from arithmetic, plus no-IRQ controls for REPE/REPNE conditional exit."
+    },
+    {
+      "file": "A8.MOO.gz",
+      "tests": 4,
+      "cycles": 42,
+      "sha256": "e6452c2657029bc09ef64eae5d311906fb20f33c9154fb74cdf0d513da6ffb4a",
+      "description": "Testing byte immediate TEST ignoring stale temporary high bytes left by a word ADD."
+    },
+    {
+      "file": "AE.MOO.gz",
+      "tests": 4,
+      "cycles": 78,
+      "sha256": "2708c4741ed3eee745301c60985b01e1caa2c7f63a0c4db030ffb2c1a4d99787",
+      "description": "Testing SCASB ignoring a stale REPC prefix with CF=1 set by a preceding ADD."
+    },
+    {
+      "file": "CE.MOO.gz",
+      "tests": 8,
+      "cycles": 402,
+      "sha256": "4df26e5019561e7966d8afc5692e0320927f02377c91f9824a6814fe3fb7937b",
+      "description": "Testing INTO observing overflow set by a preceding INC, including the word-register path."
+    },
+    {
+      "file": "CF.MOO.gz",
+      "tests": 12,
+      "cycles": 294,
+      "sha256": "4c04db60e58b37842f69499a78698fa2d9fbdd12d2df433956d9c5f5de04b81e",
+      "description": "Testing IRET loading raw FLAGS with MD=0 and noncanonical reserved bits while staying in native mode."
+    },
+    {
+      "file": "D4.MOO.gz",
+      "tests": 4,
+      "cycles": 197,
+      "sha256": "32a8ba8c69dc8321b283d924ac3239b7ed57743a8c443bd5ad4c5f72ea2326c9",
+      "description": "Testing AAM using its byte radix after MUL populates word temporaries."
+    },
+    {
+      "file": "D7.MOO.gz",
+      "tests": 28,
+      "cycles": 534,
+      "sha256": "66c5de3f5293c913ba3c7f2bc166432270049502ea67044219c7532c052ae0f6",
+      "description": "Testing XLAT resetting address-addition state after SUB, DEC, SHR, MOVSB, STOSW, XOR and byte arithmetic (16-bit sum wrap)."
+    },
+    {
+      "file": "EC.MOO.gz",
+      "tests": 4,
+      "cycles": 80,
+      "sha256": "b14c90f935e832f66d1038c7dc6bab695abbd46e33829d0c6dd0607ec0896057",
+      "description": "Testing back-to-back I/O write/read bus ordering (unconnected input returns FFh)."
+    },
+    {
+      "file": "F5.MOO.gz",
+      "tests": 12,
+      "cycles": 98,
+      "sha256": "ab7c6f1d81d22bf88dc5cefd3feeb16df480255a9de3f9b63371f10593b7a281",
+      "description": "Testing CMC complementing CF written by a preceding SAHF or byte ADD."
+    },
+    {
+      "file": "F6.7.MOO.gz",
+      "tests": 8,
+      "cycles": 634,
+      "sha256": "a918d9d5d1fd75aa4bfa7994c889254fb34a2932eb75f5ed9af769b072b335c7",
+      "description": "Testing signed byte IDIV after a nonzero packed-decimal subtraction."
+    },
+    {
+      "file": "F7.5.MOO.gz",
+      "tests": 24,
+      "cycles": 2146,
+      "sha256": "20346a6487b2d2f0b17d7dbe11b61ce90a9fa7fd5bfacea07d20b5d5fb3134eb",
+      "description": "Testing word IMUL sign initialization after a prior IMUL, negative IDIV or nonzero packed-decimal result."
+    },
+    {
+      "file": "F8.MOO.gz",
+      "tests": 8,
+      "cycles": 62,
+      "sha256": "a73e905d85b05ed4b9dd26d033e9bb4834d144f674b5f6378e397c1a6a519e29",
+      "description": "Testing CLC clearing CF written by a preceding SAHF."
+    },
+    {
+      "file": "FF.0.MOO.gz",
+      "tests": 4,
+      "cycles": 109,
+      "sha256": "7269c3115a41a9b25bd7b1f60103361bdef69d1c447541d1e1a518f7863e04cb",
+      "description": "Testing whether a LOCK prefix on CLC leaks onto a following memory INC bus cycle."
+    }
+  ]
+}

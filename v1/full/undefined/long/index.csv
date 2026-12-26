@@ -1,0 +1,6 @@
+filename,test_number,disassembly,hash,cycles,case_id,description
+0F20.MOO.gz,0,add4s,b9ffabbdb6fb4f2fc810b2cad68c5da3cc3baf21,1441811,bcd-zero-20-0,"Characterizes the standalone 0F20 form: add4s. Registers, memory, FLAGS and bus observations are compared against hardware."
+0F22.MOO.gz,0,sub4s,b12573cd836b4f400ee38d23d8c1658ac537fe43,1441811,bcd-zero-22-255,"Characterizes the standalone 0F22 form: sub4s. Registers, memory, FLAGS and bus observations are compared against hardware."
+0F26.MOO.gz,0,cmp4s,78eaac217185c7ecff64fcc53adb961f815c4aa9,1376276,bcd-zero-26-0,"Characterizes the standalone 0F26 form: cmp4s. Registers, memory, FLAGS and bus observations are compared against hardware."
+0F33.MOO.gz,0,"pushf; db 0x0F,0x33,0x07",55dc1b118cd71d2326460e4b93b2331bc05e3452,65558,bitfield-33-07-opr-pushf,"PUSHF explicitly writes initial FLAGS=F002h through OPR before the undefined 0F33 [BX] form. Tests the same operand reads, writes and register/FLAGS results as the previous loader-dependent capture."
+0F3A.MOO.gz,0,"db 0x0F,0x3A,0xC1,0x90",5ebce070d1b41b4372770cc9ab5e03eb064426de,65473,neighbor-0f3a-immediate,"Characterizes the standalone 0F3A form: db 0x0F,0x3A,0xC1,0x90. Registers, memory, FLAGS and bus observations are compared against hardware."

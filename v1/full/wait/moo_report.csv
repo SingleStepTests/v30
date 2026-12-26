@@ -1,0 +1,2 @@
+file,test_ct,mnemonic,regs mod,total cyc,min cyc,max cyc,avg cyc,total mr,min mr,max mr,total mw,min mw,max mw,code fetches,io reads,io writes,inta,f modified,f always set,f always clr,exceptions,exc_total,intr delayed tests,nmi delayed tests,trap delayed tests
+9B.MOO.gz,5896,wait,-,535888,3,498,90.89,2080,0,4,3120,0,6,15066,0,0,384,..i.....,........,........,"1,2,32",880 events (14.9% of tests),0,0,0

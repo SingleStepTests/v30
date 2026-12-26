@@ -1,0 +1,84 @@
+{
+  "cpu": "V30",
+  "suite": "1.0",
+  "format": "MOO 1.2",
+  "files": [
+    {
+      "file": "07.MOO.gz",
+      "tests": 18,
+      "cycles": 1296,
+      "sha256": "6bc5431320b87162dbfe90b7598dc60cfaeddde410960f069470a2194b194c54",
+      "description": "Testing POP ES followed by MOV AX,BX for segment-load interrupt/trap shadow behavior."
+    },
+    {
+      "file": "17.MOO.gz",
+      "tests": 74,
+      "cycles": 6394,
+      "sha256": "562cb581eb4701ec05f52f07e500b69d781d2b92140fb6bd6aa7aa2806456822",
+      "description": "Testing POP SS interrupt/trap shadow chaining, flag changes and event priority before MOV SP, POPF, POP SS, INT3 or divide-by-zero."
+    },
+    {
+      "file": "1F.MOO.gz",
+      "tests": 18,
+      "cycles": 1296,
+      "sha256": "a03fef85b44b71de414f01238954c80c36ffab59059f369d15c885f5c72c6149",
+      "description": "Testing POP DS followed by MOV AX,BX for segment-load interrupt/trap shadow behavior."
+    },
+    {
+      "file": "8C.MOO.gz",
+      "tests": 18,
+      "cycles": 1195,
+      "sha256": "bd22718ea2768e6e9e2e91ebbf6949c9658cd23735e058b91b26ad0b9acd2716",
+      "description": "Testing MOV AX,SS followed by MOV BX,CX as segment-register read controls for interrupt/trap shadows."
+    },
+    {
+      "file": "8E.MOO.gz",
+      "tests": 36,
+      "cycles": 2737,
+      "sha256": "217d235ef4e0580ca34986c4154a5b80752adea98e42992314b5ee095db9b421",
+      "description": "Testing MOV SS followed by MOV SP or REP MOVSB for TF/INTR/NMI deferral across edge timings, alignments and queue states."
+    },
+    {
+      "file": "9B.MOO.gz",
+      "tests": 72,
+      "cycles": 4762,
+      "sha256": "9f892d29e36d346b91d4ecb0ee964d72f5c25170a78b8818d4e4d62c52f11c2c",
+      "description": "Testing WAIT followed by CLI, MOV AX,BX or HLT with TF/INTR/NMI and TEST already-low or held-high pulses."
+    },
+    {
+      "file": "9D.MOO.gz",
+      "tests": 2,
+      "cycles": 126,
+      "sha256": "33c840c25c1733dad1fc41ab65a34d71c266fcb1b0c74b4f6765e55c1053d8a1",
+      "description": "Testing POPF loading FLAGS=7FFFh (MD=0, TF=1, IF=1) and trapping while staying in native mode."
+    },
+    {
+      "file": "A4.MOO.gz",
+      "tests": 32,
+      "cycles": 3028,
+      "sha256": "82eb76379e4d098b822deb08faa8159a7116e7b6341a8020c17ab158ae5a0ffd",
+      "description": "Testing interrupted REP MOVSB after ES+LOCK arithmetic or early-exit ES REPNE SCASB for prefix-class cleanup and restart IP."
+    },
+    {
+      "file": "A6.MOO.gz",
+      "tests": 96,
+      "cycles": 8224,
+      "sha256": "3282e9fa6826d1ea896ad4dbe8d1441a6cb215a57b024aa52fa886124ce5afde",
+      "description": "Testing conditional REPE/REPNE CMPSB exit vs INTR across single-clock sweep edges, queue states, alignments and continuing controls."
+    },
+    {
+      "file": "CF.MOO.gz",
+      "tests": 2,
+      "cycles": 146,
+      "sha256": "cea03a47cb505957ede85bb28f34a844c8d05020ec34bc1abfdd8512fef7f97b",
+      "description": "Testing IRET loading FLAGS=7FFFh (MD=0, TF=1, IF=1) and trapping while staying in native mode."
+    },
+    {
+      "file": "FB.MOO.gz",
+      "tests": 54,
+      "cycles": 3272,
+      "sha256": "b313da40e9342011e96b822997dbdb5cc078205cfb3c95bee73c1b42e35eb584",
+      "description": "Testing STI followed by CLI, MOV SS/NOP or REP MOVSB for interrupt enabling, disabling and chained shadows."
+    }
+  ]
+}

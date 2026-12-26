@@ -1,0 +1,238 @@
+{
+  "cpu": "V30",
+  "suite": "1.0",
+  "format": "MOO 1.2",
+  "files": [
+    {
+      "file": "C0.0.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "6af84b5abce43f462b51279d16a874a9d2f109a64f6e528136dc03006064e468",
+      "description": "Testing byte ROL with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C0.1.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "aa39d196a89c5dcd2325e5ffa39483f0d1eec0d3a82791340439c2460c6fbc92",
+      "description": "Testing byte ROR with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C0.2.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "7b1c8b0cbad8c795caeceffcd08e7476d6004ed06d26bcdc78aec917c0b6de06",
+      "description": "Testing byte RCL with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C0.3.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "b7d7e6907d967d300cb9dcab7cd8c5cc976f7395d901ef68e6ece08ff0a8dc16",
+      "description": "Testing byte RCR with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C0.4.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "368416f41362f2ae51c447862556155a3587158523f9a739566743694aa38e10",
+      "description": "Testing byte SHL with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C0.5.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "c9af7c9daa1525691b5d6819f7a9fac9fc6d701cb240fd48b0804c82d5fe1f33",
+      "description": "Testing byte SHR with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C0.6.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "23157da8c9b7457103be6280599a80f7dfb460b922ced4d6976dcfc50c364d0f",
+      "description": "Testing byte SHL (undocumented /6 alias) with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C0.7.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "c57a2c3980ed965dfb79fe7cd3795e8c877386d0e402d91e631affd8895ab66e",
+      "description": "Testing byte SAR with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C1.0.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "577e108fdc90c6abda28cebc03362d8fa765c5dd256b847ccbdb05a0e761add1",
+      "description": "Testing word ROL with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C1.1.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "b857544e7369bfc758e476039694bafdd1d131e0b75cfa60b29dfa4b7ab0882e",
+      "description": "Testing word ROR with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C1.2.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "af88619615892a4921a1381cd5abfc865a089e9dc48e5a98910685d8c53fe8cd",
+      "description": "Testing word RCL with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C1.3.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "bdf0044cd178c31705c0ea0c40ebec740d42da9c1d329dd4d02a40483b385418",
+      "description": "Testing word RCR with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C1.4.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "04a9f8bee08cca8e7bc2bef67202c2b7c506ac5dfb82aed0e01c503915f6a8f7",
+      "description": "Testing word SHL with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C1.5.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "937bb97cb5e1861deb708e512d08dc3c6917e1a6e85ee7d264f222108fdcdca1",
+      "description": "Testing word SHR with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C1.6.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "af7ed4d1878d13a75f7516977624067189cc1be83f514950f8cffb03cc18a2bc",
+      "description": "Testing word SHL (undocumented /6 alias) with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C1.7.MOO.gz",
+      "tests": 4,
+      "cycles": 642,
+      "sha256": "7afa2ca0de027df97acdbc727bafb05266821f2277e088604c9fc2ad8f460cbd",
+      "description": "Testing word SAR with large immediate counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "C8.MOO.gz",
+      "tests": 28,
+      "cycles": 23228,
+      "sha256": "ae10d1e295c8ae96af00bfc9e5c4ed893a03349979b9d0a31eee316e39c8b2ab",
+      "description": "Testing ENTER with large nesting levels (31, 32, 63, 64, 127, 128 and 255) across queue states and IP alignments."
+    },
+    {
+      "file": "D2.0.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "8996bffaa23a56781b5aa6f528289b3d366fd6855d61108cb6e902712a212112",
+      "description": "Testing byte ROL with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D2.1.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "c924d5835736fb0496b01b1832a8d8cc94aa123ed74e7e782700cd693c169a7e",
+      "description": "Testing byte ROR with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D2.2.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "bb5494b48f1d00441676115f446027e73a2653de2f4a6ddc9eff79a903eca67f",
+      "description": "Testing byte RCL with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D2.3.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "57355ba2040e81887b801420ed1644057423f7ad0d12cb65a7e4358a395ff0f6",
+      "description": "Testing byte RCR with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D2.4.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "a0cd6e6c01df9bb74bbc29f18de685ae6c2e64f1c6bd6aafcc0fe79be6589492",
+      "description": "Testing byte SHL with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D2.5.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "bd2517d3294921b3fe2ee8a6aeca90497996d007e39310cbde0d7195dcaf76ce",
+      "description": "Testing byte SHR with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D2.6.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "d229d4df67a35151d3dd6b869062d4f3e819f24ca3fb24dac4b6522d49542fa6",
+      "description": "Testing byte SHL (undocumented /6 alias) with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D2.7.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "a6b0cb72aebfc04e6e38b8b0d509b353d7d1a3e203e338a400a6864d41c4808c",
+      "description": "Testing byte SAR with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D3.0.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "e3b75736af8d5354eef4eca9de5436130a96eb653518f3afb779f79bb625a958",
+      "description": "Testing word ROL with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D3.1.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "6039ca15f128c922fbe24d585034596eb1db9831f740fd3f2cd4b2c5d8467823",
+      "description": "Testing word ROR with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D3.2.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "b61bdbae24b7910aedc5eb679ad4b5dba9a2957bcc0749dccffe31a6be812d36",
+      "description": "Testing word RCL with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D3.3.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "83f71f88414a6e4b26b6ff2444fb1f0f5ded5ede970104f164009bc8f26293ea",
+      "description": "Testing word RCR with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D3.4.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "145a18c27e1c87f4a0d03a160e0d97c506f20ae126287d53b9fa1132c8b3a97c",
+      "description": "Testing word SHL with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D3.5.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "9b656dd410ff5e1f5d8eee6221213de62417b560b9120198f12dd751ab10e51f",
+      "description": "Testing word SHR with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D3.6.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "cae8bcf477b44d6ffa80d88a53a5acd5442885f6a366eff90059d0111dc94eda",
+      "description": "Testing word SHL (undocumented /6 alias) with large CL counts (64, 127, 128 and 255)."
+    },
+    {
+      "file": "D3.7.MOO.gz",
+      "tests": 4,
+      "cycles": 634,
+      "sha256": "ea16fdca5a77b5d9abb828b1e3cbe2c85565c7e8115cb6c079087efd4280a18b",
+      "description": "Testing word SAR with large CL counts (64, 127, 128 and 255)."
+    }
+  ]
+}

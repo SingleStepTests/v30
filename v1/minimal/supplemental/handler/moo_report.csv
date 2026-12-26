@@ -1,0 +1,2 @@
+file,test_ct,mnemonic,regs mod,total cyc,min cyc,max cyc,avg cyc,total mr,min mr,max mr,total mw,min mw,max mw,code fetches,io reads,io writes,inta,f modified,f always set,f always clr,exceptions,exc_total,intr delayed tests,nmi delayed tests,trap delayed tests
+0F20.MOO.gz,4,add4s,-,425,0,0,106.25,16,4,4,16,4,4,32,0,0,0,........,........,........,0,4 events (100.0% of tests),0,0,0

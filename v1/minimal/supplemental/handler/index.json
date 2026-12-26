@@ -1,0 +1,14 @@
+{
+  "cpu": "V30",
+  "suite": "1.0",
+  "format": "MOO 1.2",
+  "files": [
+    {
+      "file": "0F20.MOO.gz",
+      "tests": 4,
+      "cycles": 425,
+      "sha256": "1b21fc5ead6195c5a4c71af3a7846f8ba1003c35e96fb899c169af6440fe4d11",
+      "description": "Testing faulting byte IDIV (0100h / FFh) jumping via vector 0 directly into zero-operand ADD4S."
+    }
+  ]
+}

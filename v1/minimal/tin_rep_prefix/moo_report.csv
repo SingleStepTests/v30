@@ -1,0 +1,11 @@
+file,test_ct,mnemonic,regs mod,total cyc,min cyc,max cyc,avg cyc,total mr,min mr,max mr,total mw,min mw,max mw,code fetches,io reads,io writes,inta,f modified,f always set,f always clr,exceptions,exc_total,intr delayed tests,nmi delayed tests,trap delayed tests
+A4.MOO.gz,499,movsb,-,37505,0,0,75.16,1417,2,3,1916,3,4,3069,0,0,354,..i.....,........,..i.....,"1,2,32",499 events (100.0% of tests),0,0,0
+A5.MOO.gz,499,movsw,-,37505,0,0,75.16,1417,2,3,1916,3,4,3069,0,0,354,..i.....,........,..i.....,"1,2,32",499 events (100.0% of tests),0,0,0
+A6.MOO.gz,499,cmpsb,-,40851,0,0,81.87,1836,2,4,1497,3,3,3066,0,0,354,o.isz.pc,........,..i.....,"1,2,32",499 events (100.0% of tests),0,0,0
+A7.MOO.gz,499,cmpsw,-,40851,0,0,81.87,1836,2,4,1497,3,3,3066,0,0,354,o.isz.pc,........,..i.....,"1,2,32",499 events (100.0% of tests),0,0,0
+AA.MOO.gz,499,stosb,-,35941,0,0,72.03,998,2,2,1916,3,4,3069,0,0,354,..i.....,........,..i.....,"1,2,32",499 events (100.0% of tests),0,0,0
+AB.MOO.gz,499,stosw,-,35941,0,0,72.03,998,2,2,1916,3,4,3069,0,0,354,..i.....,........,..i.....,"1,2,32",499 events (100.0% of tests),0,0,0
+AC.MOO.gz,499,lodsb,-,38762,0,0,77.68,1417,2,3,1497,3,3,3069,0,0,354,..i.....,........,..i.....,"1,2,32",499 events (100.0% of tests),0,0,0
+AD.MOO.gz,499,lodsw,-,38762,0,0,77.68,1417,2,3,1497,3,3,3069,0,0,354,..i.....,........,..i.....,"1,2,32",499 events (100.0% of tests),0,0,0
+AE.MOO.gz,499,scasb,-,40013,0,0,80.19,1417,2,3,1497,3,3,3066,0,0,354,o.isz.pc,........,..i.....,"1,2,32",499 events (100.0% of tests),0,0,0
+AF.MOO.gz,499,scasw,-,40013,0,0,80.19,1417,2,3,1497,3,3,3066,0,0,354,o.isz.pc,........,..i.....,"1,2,32",499 events (100.0% of tests),0,0,0

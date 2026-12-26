@@ -1,0 +1,42 @@
+{
+  "cpu": "V30",
+  "suite": "1.0",
+  "format": "MOO 1.2",
+  "files": [
+    {
+      "file": "01.MOO.gz",
+      "tests": 8,
+      "cycles": 224,
+      "sha256": "f763d8ca4e36da2afc2e5fd8a420545e647eeb1ea681f01566dd14b34060e01c",
+      "description": "Testing memory ADD read-modify-write timing with and without byte displacements."
+    },
+    {
+      "file": "89.MOO.gz",
+      "tests": 6,
+      "cycles": 123,
+      "sha256": "9d5138303a53976fc9dcc9ae4f9b3ffd78b7d7dad11000d5640ce44ed316bb18",
+      "description": "Testing MOV mem,AX store timing issued by microcode."
+    },
+    {
+      "file": "8A.MOO.gz",
+      "tests": 8,
+      "cycles": 176,
+      "sha256": "dc643885fa40466bbd13c48e79ace92285b431d1c6aa80f441334f222f130a71",
+      "description": "Testing MOV AL,mem byte read timing with and without byte displacements."
+    },
+    {
+      "file": "8B.MOO.gz",
+      "tests": 66,
+      "cycles": 1468,
+      "sha256": "bb1d3fdbf296f3dc6bdeef23898edb96a8a37c19ccc191a472189821f3d5fbbc",
+      "description": "Testing MOV AX,mem load timing across queue phases, IP alignments, addressing modes and displacements."
+    },
+    {
+      "file": "8C.MOO.gz",
+      "tests": 8,
+      "cycles": 160,
+      "sha256": "e10c8a3c2496842bc4fa8f5dfc96dd11055f739a527a2e35e1a4ee3ddda6cd05",
+      "description": "Testing MOV mem,DS write timing through DS and SS."
+    }
+  ]
+}

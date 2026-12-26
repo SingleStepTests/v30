@@ -1,0 +1,42 @@
+{
+  "cpu": "V30",
+  "suite": "1.0",
+  "format": "MOO 1.2",
+  "files": [
+    {
+      "file": "0F20.MOO.gz",
+      "tests": 1,
+      "cycles": 1441811,
+      "sha256": "e9fd9539e25a9329fac3baa3f50de03af44e8b858644666827a05acad4b37923",
+      "description": "Testing million-cycle ADD4S with CL=0 (65,536-iteration loop counter underflow)."
+    },
+    {
+      "file": "0F22.MOO.gz",
+      "tests": 1,
+      "cycles": 1441811,
+      "sha256": "26343bd7146aae54d81217f5413d2294434fa4f4790bcb18234d161bad3985d0",
+      "description": "Testing million-cycle SUB4S with CL=255 (65,536-iteration loop counter underflow)."
+    },
+    {
+      "file": "0F26.MOO.gz",
+      "tests": 1,
+      "cycles": 1376276,
+      "sha256": "9ef3bdf04e47d46c6b0ed11e4c9924f875bb2de01b6f3a2e98fc4ecc2cebae29",
+      "description": "Testing million-cycle CMP4S with CL=0 (65,536-iteration loop counter underflow)."
+    },
+    {
+      "file": "0F33.MOO.gz",
+      "tests": 1,
+      "cycles": 65558,
+      "sha256": "04ba937b1487d83647b73642c747cecdf7a06f9b3239ef0c335f79a23989b81d",
+      "description": "Testing long undefined 0F33 [BX] memory form after explicit PUSHF OPR setup."
+    },
+    {
+      "file": "0F3A.MOO.gz",
+      "tests": 1,
+      "cycles": 65473,
+      "sha256": "e5096c51e31bdfde94009620e55e127a2c9dde1b807591f58aea4e97f9d37514",
+      "description": "Testing long undefined 0F3A (falls through to 0F3B BEXT imm8, with explicit immediate byte 90h)."
+    }
+  ]
+}

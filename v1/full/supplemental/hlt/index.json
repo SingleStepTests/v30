@@ -1,0 +1,15 @@
+{
+  "cpu": "V30",
+  "suite": "1.0",
+  "format": "MOO 1.2",
+  "files": [
+    {
+      "file": "F4.MOO.gz",
+      "tests": 6,
+      "cycles": 393,
+      "sha256": "565fc020edd4bb85b256e0159fed099418a8e9d15d02a2d06259f72736db4ea8",
+      "replay": "timed pins/TF",
+      "description": "Testing HLT wake-up timing with INTR asserted during T2, T3 or T4 of the second code fetch at odd and even IP."
+    }
+  ]
+}
